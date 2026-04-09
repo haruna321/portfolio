@@ -319,6 +319,7 @@ body {
 
 .p-works__tags {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
   justify-content: flex-end;
 }
@@ -440,8 +441,8 @@ body {
    ========================================================================== */
 
 @media (max-width: 640px) {
-  .c-nav { padding: 20px 24px; }
-  .c-nav__list { gap: 24px; }
+  .c-nav { padding: 16px 16px; }
+  .c-nav__list { gap: 16px; }
 
   .l-section { padding: var(--f-space-xl) 24px; }
 
@@ -450,7 +451,7 @@ body {
   .p-about__grid { grid-template-columns: 1fr; gap: 40px; }
 
   .p-works__item { grid-template-columns: 48px 1fr; gap: var(--f-space-sm); }
-  .p-works__tags { justify-content: flex-start; }
+  .p-works__tags { grid-column: 2; justify-content: flex-start; }
 
   .p-career__item { grid-template-columns: 1fr; gap: var(--f-space-xs); }
 
