@@ -1,0 +1,458 @@
+/* ==========================================================================
+   Foundation
+   ========================================================================== */
+
+/* Foundation > Reset
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Foundation > Base
+   -------------------------------------------------------------------------- */
+:root {
+  --f-color-bg:   #f7f6f3;
+  --f-color-ink:  #1a1a18;
+  --f-color-mid:  #888880;
+  --f-color-line: #ddddd8;
+
+  --f-font-serif: 'Cormorant Garamond', serif;
+  --f-font-sans:  'Noto Sans JP', sans-serif;
+
+  --f-space-xs:  8px;
+  --f-space-sm:  16px;
+  --f-space-md:  32px;
+  --f-space-lg:  48px;
+  --f-space-xl:  80px;
+  --f-space-2xl: 120px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--f-color-bg);
+  color: var(--f-color-ink);
+  font-family: var(--f-font-sans);
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.03em;
+}
+
+/* ==========================================================================
+   Layout
+   ========================================================================== */
+
+/* Layout > Header
+   -------------------------------------------------------------------------- */
+.l-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: var(--f-color-bg);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.l-header--scrolled {
+  border-color: var(--f-color-line);
+}
+
+/* Layout > Section
+   -------------------------------------------------------------------------- */
+.l-section {
+  padding: var(--f-space-2xl) var(--f-space-lg);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Layout > Footer
+   -------------------------------------------------------------------------- */
+.l-footer {
+  border-top: 1px solid var(--f-color-line);
+  padding: var(--f-space-md) var(--f-space-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ==========================================================================
+   Object / Component
+   ========================================================================== */
+
+/* Component > Nav
+   -------------------------------------------------------------------------- */
+.c-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px var(--f-space-lg);
+}
+
+.c-nav__logo {
+  font-family: var(--f-font-serif);
+  font-size: 18px;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.c-nav__list {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.c-nav__link {
+  text-decoration: none;
+  color: var(--f-color-mid);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.c-nav__link:hover {
+  color: var(--f-color-ink);
+}
+
+/* Component > Section Label
+   -------------------------------------------------------------------------- */
+.c-section-label {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--f-color-mid);
+  margin-bottom: var(--f-space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--f-space-sm);
+}
+
+.c-section-label::after {
+  content: '';
+  flex: 1;
+  max-width: var(--f-space-lg);
+  height: 1px;
+  background-color: var(--f-color-line);
+}
+
+.c-section-label--center {
+  justify-content: center;
+}
+
+/* Component > Tag
+   -------------------------------------------------------------------------- */
+.c-tag {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border: 1px solid var(--f-color-line);
+  color: var(--f-color-mid);
+  white-space: nowrap;
+}
+
+/* Component > Skill
+   -------------------------------------------------------------------------- */
+.c-skill {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--f-color-line);
+  font-size: 13px;
+}
+
+.c-skill:first-of-type {
+  border-top: 1px solid var(--f-color-line);
+}
+
+
+
+/* ==========================================================================
+   Object / Project
+   ========================================================================== */
+
+/* Project > Hero
+   -------------------------------------------------------------------------- */
+.p-hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--f-space-2xl) var(--f-space-lg) var(--f-space-xl);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.p-hero__eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--f-color-mid);
+  margin-bottom: var(--f-space-md);
+  opacity: 0;
+  animation: fadeUp 0.8s 0.2s forwards;
+}
+
+.p-hero__heading {
+  font-family: var(--f-font-serif);
+  font-size: clamp(52px, 8vw, 96px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin-bottom: 40px;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.4s forwards;
+}
+
+.p-hero__desc {
+  max-width: 480px;
+  color: var(--f-color-mid);
+  line-height: 2;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.6s forwards;
+}
+
+.p-hero__scroll {
+  margin-top: var(--f-space-xl);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--f-color-mid);
+  display: flex;
+  align-items: center;
+  gap: var(--f-space-sm);
+  opacity: 0;
+  animation: fadeUp 0.8s 0.9s forwards;
+}
+
+.p-hero__scroll::before {
+  content: '';
+  width: var(--f-space-lg);
+  height: 1px;
+  background-color: var(--f-color-line);
+}
+
+/* Project > About
+   -------------------------------------------------------------------------- */
+.p-about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+}
+
+.p-about__heading {
+  font-family: var(--f-font-serif);
+  font-size: 36px;
+  font-weight: 300;
+  line-height: 1.3;
+  margin-bottom: 24px;
+}
+
+.p-about__text {
+  color: var(--f-color-mid);
+  line-height: 2;
+  margin-bottom: var(--f-space-sm);
+}
+
+.p-about__skills-title {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  color: var(--f-color-mid);
+}
+
+/* Project > Works
+   -------------------------------------------------------------------------- */
+.p-works__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.p-works__item {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: var(--f-space-md);
+  align-items: start;
+  padding: var(--f-space-md) 0;
+  border-bottom: 1px solid var(--f-color-line);
+}
+
+.p-works__list .p-works__item:first-child {
+  border-top: 1px solid var(--f-color-line);
+}
+
+
+.p-works__num {
+  font-family: var(--f-font-serif);
+  font-size: 13px;
+  color: var(--f-color-mid);
+  padding-top: 3px;
+}
+
+.p-works__client {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--f-color-mid);
+  margin-bottom: 6px;
+}
+
+.p-works__title {
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: var(--f-space-xs);
+}
+
+.p-works__role {
+  font-size: 12px;
+  color: var(--f-color-mid);
+}
+
+.p-works__tags {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.p-works__note {
+  margin-top: var(--f-space-md);
+  font-size: 11px;
+  color: var(--f-color-mid);
+  letter-spacing: 0.08em;
+}
+
+/* Project > Career
+   -------------------------------------------------------------------------- */
+.p-career__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.p-career__item {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: var(--f-space-md);
+  padding: 28px 0;
+  border-bottom: 1px solid var(--f-color-line);
+}
+
+.p-career__list .p-career__item:first-child {
+  border-top: 1px solid var(--f-color-line);
+}
+
+.p-career__period {
+  font-size: 12px;
+  color: var(--f-color-mid);
+  padding-top: 2px;
+}
+
+.p-career__company {
+  font-size: 13px;
+  font-weight: 400;
+  margin-bottom: 4px;
+}
+
+.p-career__desc {
+  font-size: 12px;
+  color: var(--f-color-mid);
+  line-height: 1.8;
+}
+
+/* Project > Contact
+   -------------------------------------------------------------------------- */
+.p-contact {
+  border-top: 1px solid var(--f-color-line);
+  text-align: center;
+}
+
+.p-contact__heading {
+  font-family: var(--f-font-serif);
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 300;
+  line-height: 1.2;
+  margin-bottom: var(--f-space-md);
+}
+
+.p-contact__sub {
+  color: var(--f-color-mid);
+  margin-bottom: var(--f-space-lg);
+}
+
+.p-contact__link {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  text-decoration: none;
+  color: var(--f-color-ink);
+  border-bottom: 1px solid var(--f-color-ink);
+  padding-bottom: 4px;
+  transition: opacity 0.2s;
+}
+
+.p-contact__link:hover {
+  opacity: 0.4;
+}
+
+/* Project > Footer
+   -------------------------------------------------------------------------- */
+.p-footer__copy,
+.p-footer__info {
+  font-size: 11px;
+  color: var(--f-color-mid);
+  letter-spacing: 0.08em;
+}
+
+/* ==========================================================================
+   Object / Utility
+   ========================================================================== */
+
+.u-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.u-reveal--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   Animation
+   ========================================================================== */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 640px) {
+  .c-nav { padding: 20px 24px; }
+  .c-nav__list { gap: 24px; }
+
+  .l-section { padding: var(--f-space-xl) 24px; }
+
+  .p-hero { padding-left: 24px; padding-right: 24px; }
+
+  .p-about__grid { grid-template-columns: 1fr; gap: 40px; }
+
+  .p-works__item { grid-template-columns: 48px 1fr; gap: var(--f-space-sm); }
+  .p-works__tags { justify-content: flex-start; }
+
+  .p-career__item { grid-template-columns: 1fr; gap: var(--f-space-xs); }
+
+  .l-footer { flex-direction: column; gap: var(--f-space-xs); text-align: center; }
+}

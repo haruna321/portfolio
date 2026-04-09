@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================================================
+       Layout > Header
+       ================================================ -->
+  <header class="l-header" id="js-header">
+    <nav class="c-nav">
+      <div class="c-nav__logo">Portfolio</div>
+      <ul class="c-nav__list">
+        <li><a class="c-nav__link" href="#about">About</a></li>
+        <li><a class="c-nav__link" href="#works">Works</a></li>
+        <li><a class="c-nav__link" href="#career">Career</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================================================
+       Layout > Main
+       ================================================ -->
+  <main>
+
+    <!-- Project > Hero -->
+    <section id="hero" aria-label="Hero">
+      <div class="p-hero">
+        <p class="p-hero__eyebrow">Web Developer &amp; Coding Director</p>
+        <h1 class="p-hero__heading">Freelance<br>Web<br>Developer.</h1>
+        <p class="p-hero__desc">
+          HTML / CSS / JavaScript / WordPress を中心に、<br>
+          企業からスタートアップまで幅広い Web 制作に携わってきました。<br>
+          リードコーダーとしての経験を活かし、<br>
+          品質と納期を両立したものづくりをします。
+        </p>
+        <p class="p-hero__scroll">Scroll to explore</p>
+      </div>
+    </section>
+
+    <!-- Project > About -->
+    <section id="about" class="l-section" aria-label="About">
+      <p class="c-section-label u-reveal">About</p>
+      <div class="p-about__grid">
+
+        <div class="u-reveal">
+          <h2 class="p-about__heading">コーディングと<br>ディレクションの<br>両輪で動く。</h2>
+          <p class="p-about__text">2020年にフリーランスとして独立。2023年からはWeb制作会社に正社員として2年半勤務しながらフリーランス案件も並行。2026年4月より再びフリーランス専業。通算6年目。</p>
+          <p class="p-about__text">コーダーとしての実装力に加え、コーディングディレクターとして制作フロー全体を管理した経験があります。レガシー環境・モダンフレームワーク問わず対応可能です。</p>
+          <p class="p-about__text">アシスタントディレクターとして、デザイナーへの指示出しや制作進行管理も担当。実装だけでなく、上流工程からプロジェクトに関わることができます。</p>
+        </div>
+
+        <div class="u-reveal">
+          <h3 class="p-about__skills-title">Skills</h3>
+          <div class="c-skill"><span>HTML / CSS</span></div>
+          <div class="c-skill"><span>JavaScript / TypeScript</span></div>
+          <div class="c-skill"><span>WordPress</span></div>
+          <div class="c-skill"><span>React / Next.js</span></div>
+          <div class="c-skill"><span>Coding Direction</span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Project > Works -->
+    <section id="works" class="l-section" aria-label="Works">
+      <p class="c-section-label u-reveal">Works</p>
+      <div class="p-works__list">
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">01</div>
+          <div>
+            <p class="p-works__client">不動産デベロッパー</p>
+            <p class="p-works__title">採用サイト制作</p>
+            <p class="p-works__role">フロントエンドコーディング</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">React</span>
+            <span class="c-tag">Next.js</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">02</div>
+          <div>
+            <p class="p-works__client">通信会社</p>
+            <p class="p-works__title">オリンピック特設ランディングページ</p>
+            <p class="p-works__role">コーディング</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">HTML</span>
+            <span class="c-tag">CSS</span>
+            <span class="c-tag">JS</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">03</div>
+          <div>
+            <p class="p-works__client">公営競技サービス企業</p>
+            <p class="p-works__title">Webサイト / イベントLP</p>
+            <p class="p-works__role">コーディングディレクター・コーダー — Shift-JIS環境を含むレガシー環境での制作管理</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">HTML</span>
+            <span class="c-tag">CSS</span>
+            <span class="c-tag">JS</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">04</div>
+          <div>
+            <p class="p-works__client">化粧品メーカー</p>
+            <p class="p-works__title">DNA検査サービスサイト</p>
+            <p class="p-works__role">アシスタントディレクター — 進行管理・デザイナーへの指示出し・要件定義書の更新</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">ディレクション</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">05</div>
+          <div>
+            <p class="p-works__client">物流グループ</p>
+            <p class="p-works__title">グループ採用サイト</p>
+            <p class="p-works__role">コーディングディレクター・コーダー</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">HTML</span>
+            <span class="c-tag">CSS</span>
+            <span class="c-tag">JS</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">06</div>
+          <div>
+            <p class="p-works__client">リゾートホテルチェーン</p>
+            <p class="p-works__title">Webサイト コンポーネント設計・ページ展開</p>
+            <p class="p-works__role">コーディングディレクター・コーダー</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">HTML</span>
+            <span class="c-tag">CSS</span>
+            <span class="c-tag">JS</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">07</div>
+          <div>
+            <p class="p-works__client">HRコンサルティング会社</p>
+            <p class="p-works__title">コーポレートサイト制作・運用</p>
+            <p class="p-works__role">デザイン・コーダー・サイト運用</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">WordPress</span>
+            <span class="c-tag">HTML</span>
+            <span class="c-tag">CSS</span>
+            <span class="c-tag">JS</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">08</div>
+          <div>
+            <p class="p-works__client">住宅サービス企業</p>
+            <p class="p-works__title">採用サイト制作・運用</p>
+            <p class="p-works__role">コーダー</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">HTML</span>
+            <span class="c-tag">CSS</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">09</div>
+          <div>
+            <p class="p-works__client">トリミングサロン</p>
+            <p class="p-works__title">コーポレートサイト制作</p>
+            <p class="p-works__role">デザイン・コーダー</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">WordPress</span>
+            <span class="c-tag">HTML</span>
+            <span class="c-tag">CSS</span>
+            <span class="c-tag">JS</span>
+          </div>
+        </div>
+
+        <div class="p-works__item u-reveal">
+          <div class="p-works__num">10</div>
+          <div>
+            <p class="p-works__client">料亭</p>
+            <p class="p-works__title">サービスサイト制作</p>
+            <p class="p-works__role">デザイン・コーダー</p>
+          </div>
+          <div class="p-works__tags">
+            <span class="c-tag">WordPress</span>
+            <span class="c-tag">HTML</span>
+            <span class="c-tag">CSS</span>
+            <span class="c-tag">JS</span>
+          </div>
+        </div>
+
+      </div>
+      <p class="p-works__note u-reveal">※ 守秘義務のため、クライアント名・URLは非公開。詳細は面談にてお伝えします。</p>
+    </section>
+
+    <!-- Project > Career -->
+    <section id="career" class="l-section" aria-label="Career">
+      <p class="c-section-label u-reveal">Career</p>
+      <div class="p-career__list">
+
+        <div class="p-career__item u-reveal">
+          <p class="p-career__period">2026.04 — 現在</p>
+          <div>
+            <p class="p-career__company">フリーランス Web 開発者</p>
+            <p class="p-career__desc">WordPress 構築・LP制作・コーポレートサイト運用保守など。複数クライアントを並行して担当。</p>
+          </div>
+        </div>
+
+        <div class="p-career__item u-reveal">
+          <p class="p-career__period">2023.09 — 2026.03</p>
+          <div>
+            <p class="p-career__company">Web 制作会社 正社員</p>
+            <p class="p-career__desc">企業向け  サイト制作に従事。フロントエンドコーディング・コーディングディレクション・アシスタントディレクションを担当。フリーランス案件も並行して継続。</p>
+          </div>
+        </div>
+
+        <div class="p-career__item u-reveal">
+          <p class="p-career__period">2020 — 2023.08</p>
+          <div>
+            <p class="p-career__company">フリーランス Web 開発者</p>
+            <p class="p-career__desc">独立後、WordPress 構築・LP制作・コーポレートサイト制作など幅広く担当。</p>
+          </div>
+        </div>
+
+        <div class="p-career__item u-reveal">
+          <p class="p-career__period">2013 — 2020</p>
+          <div>
+            <p class="p-career__company">歯科助手</p>
+            <p class="p-career__desc">医療現場での接客・患者対応経験。Web 制作へキャリアチェンジ。</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================================================
+       Layout > Footer
+       ================================================ -->
+  <footer class="l-footer">
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
